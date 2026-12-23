@@ -1,0 +1,202 @@
+[
+    {
+        "id": "R001",
+        "nom": "Cahiers de recherche — Intelligence artificielle",
+        "thematique_id": "T001"
+    },
+    {
+        "id": "R002",
+        "nom": "Études et applications — Intelligence artificielle",
+        "thematique_id": "T001"
+    },
+    {
+        "id": "R003",
+        "nom": "Cahiers de recherche — Machine learning",
+        "thematique_id": "T002"
+    },
+    {
+        "id": "R004",
+        "nom": "Études et applications — Machine learning",
+        "thematique_id": "T002"
+    },
+    {
+        "id": "R005",
+        "nom": "Cahiers de recherche — Deep learning",
+        "thematique_id": "T003"
+    },
+    {
+        "id": "R006",
+        "nom": "Études et applications — Deep learning",
+        "thematique_id": "T003"
+    },
+    {
+        "id": "R007",
+        "nom": "Cahiers de recherche — Big data",
+        "thematique_id": "T004"
+    },
+    {
+        "id": "R008",
+        "nom": "Études et applications — Big data",
+        "thematique_id": "T004"
+    },
+    {
+        "id": "R009",
+        "nom": "Cahiers de recherche — Cybersécurité",
+        "thematique_id": "T005"
+    },
+    {
+        "id": "R010",
+        "nom": "Études et applications — Cybersécurité",
+        "thematique_id": "T005"
+    },
+    {
+        "id": "R011",
+        "nom": "Cahiers de recherche — Cloud computing",
+        "thematique_id": "T006"
+    },
+    {
+        "id": "R012",
+        "nom": "Études et applications — Cloud computing",
+        "thematique_id": "T006"
+    },
+    {
+        "id": "R013",
+        "nom": "Cahiers de recherche — Internet des objets",
+        "thematique_id": "T007"
+    },
+    {
+        "id": "R014",
+        "nom": "Études et applications — Internet des objets",
+        "thematique_id": "T007"
+    },
+    {
+        "id": "R015",
+        "nom": "Cahiers de recherche — Robotique",
+        "thematique_id": "T008"
+    },
+    {
+        "id": "R016",
+        "nom": "Études et applications — Robotique",
+        "thematique_id": "T008"
+    },
+    {
+        "id": "R017",
+        "nom": "Cahiers de recherche — Blockchain",
+        "thematique_id": "T009"
+    },
+    {
+        "id": "R018",
+        "nom": "Études et applications — Blockchain",
+        "thematique_id": "T009"
+    },
+    {
+        "id": "R019",
+        "nom": "Cahiers de recherche — Data science",
+        "thematique_id": "T010"
+    },
+    {
+        "id": "R020",
+        "nom": "Études et applications — Data science",
+        "thematique_id": "T010"
+    },
+    {
+        "id": "R021",
+        "nom": "Cahiers de recherche — Réseaux informatiques",
+        "thematique_id": "T011"
+    },
+    {
+        "id": "R022",
+        "nom": "Études et applications — Réseaux informatiques",
+        "thematique_id": "T011"
+    },
+    {
+        "id": "R023",
+        "nom": "Cahiers de recherche — Bases de données",
+        "thematique_id": "T012"
+    },
+    {
+        "id": "R024",
+        "nom": "Études et applications — Bases de données",
+        "thematique_id": "T012"
+    },
+    {
+        "id": "R025",
+        "nom": "Cahiers de recherche — Vision par ordinateur",
+        "thematique_id": "T013"
+    },
+    {
+        "id": "R026",
+        "nom": "Études et applications — Vision par ordinateur",
+        "thematique_id": "T013"
+    },
+    {
+        "id": "R027",
+        "nom": "Cahiers de recherche — Traitement du langage naturel",
+        "thematique_id": "T014"
+    },
+    {
+        "id": "R028",
+        "nom": "Études et applications — Traitement du langage naturel",
+        "thematique_id": "T014"
+    },
+    {
+        "id": "R029",
+        "nom": "Cahiers de recherche — Génie logiciel",
+        "thematique_id": "T015"
+    },
+    {
+        "id": "R030",
+        "nom": "Études et applications — Génie logiciel",
+        "thematique_id": "T015"
+    },
+    {
+        "id": "R031",
+        "nom": "Cahiers de recherche — Informatique quantique",
+        "thematique_id": "T016"
+    },
+    {
+        "id": "R032",
+        "nom": "Études et applications — Informatique quantique",
+        "thematique_id": "T016"
+    },
+    {
+        "id": "R033",
+        "nom": "Cahiers de recherche — Systèmes distribués",
+        "thematique_id": "T017"
+    },
+    {
+        "id": "R034",
+        "nom": "Études et applications — Systèmes distribués",
+        "thematique_id": "T017"
+    },
+    {
+        "id": "R035",
+        "nom": "Cahiers de recherche — Réalité virtuelle",
+        "thematique_id": "T018"
+    },
+    {
+        "id": "R036",
+        "nom": "Études et applications — Réalité virtuelle",
+        "thematique_id": "T018"
+    },
+    {
+        "id": "R037",
+        "nom": "Cahiers de recherche — Systèmes embarqués",
+        "thematique_id": "T019"
+    },
+    {
+        "id": "R038",
+        "nom": "Études et applications — Systèmes embarqués",
+        "thematique_id": "T019"
+    },
+    {
+        "id": "R039",
+        "nom": "Cahiers de recherche — Bioinformatique",
+        "thematique_id": "T020"
+    },
+    {
+        "id": "R040",
+        "nom": "Études et applications — Bioinformatique",
+        "thematique_id": "T020"
+    }
+]

@@ -1,0 +1,82 @@
+[
+    {
+        "id": "T001",
+        "nom": "Intelligence artificielle"
+    },
+    {
+        "id": "T002",
+        "nom": "Machine learning"
+    },
+    {
+        "id": "T003",
+        "nom": "Deep learning"
+    },
+    {
+        "id": "T004",
+        "nom": "Big data"
+    },
+    {
+        "id": "T005",
+        "nom": "Cybersécurité"
+    },
+    {
+        "id": "T006",
+        "nom": "Cloud computing"
+    },
+    {
+        "id": "T007",
+        "nom": "Internet des objets"
+    },
+    {
+        "id": "T008",
+        "nom": "Robotique"
+    },
+    {
+        "id": "T009",
+        "nom": "Blockchain"
+    },
+    {
+        "id": "T010",
+        "nom": "Data science"
+    },
+    {
+        "id": "T011",
+        "nom": "Réseaux informatiques"
+    },
+    {
+        "id": "T012",
+        "nom": "Bases de données"
+    },
+    {
+        "id": "T013",
+        "nom": "Vision par ordinateur"
+    },
+    {
+        "id": "T014",
+        "nom": "Traitement du langage naturel"
+    },
+    {
+        "id": "T015",
+        "nom": "Génie logiciel"
+    },
+    {
+        "id": "T016",
+        "nom": "Informatique quantique"
+    },
+    {
+        "id": "T017",
+        "nom": "Systèmes distribués"
+    },
+    {
+        "id": "T018",
+        "nom": "Réalité virtuelle"
+    },
+    {
+        "id": "T019",
+        "nom": "Systèmes embarqués"
+    },
+    {
+        "id": "T020",
+        "nom": "Bioinformatique"
+    }
+]

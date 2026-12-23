@@ -1,2 +1,9 @@
 pymongo
 neo4j
+pandas
+streamlit
+networkx
+plotly
+faker
+scipy
+python-dotenv

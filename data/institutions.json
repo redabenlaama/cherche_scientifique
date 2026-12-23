@@ -1,0 +1,182 @@
+[
+    {
+        "id": "I001",
+        "nom": "Université Riou de Casablanca",
+        "ville": "Casablanca",
+        "pays": "Maroc"
+    },
+    {
+        "id": "I002",
+        "nom": "Institut Marie de Casablanca",
+        "ville": "Casablanca",
+        "pays": "Maroc"
+    },
+    {
+        "id": "I003",
+        "nom": "École supérieure Laurent de Casablanca",
+        "ville": "Casablanca",
+        "pays": "Maroc"
+    },
+    {
+        "id": "I004",
+        "nom": "Université Traore de Rabat",
+        "ville": "Rabat",
+        "pays": "Maroc"
+    },
+    {
+        "id": "I005",
+        "nom": "Institut Paris de Rabat",
+        "ville": "Rabat",
+        "pays": "Maroc"
+    },
+    {
+        "id": "I006",
+        "nom": "École supérieure Moulin de Rabat",
+        "ville": "Rabat",
+        "pays": "Maroc"
+    },
+    {
+        "id": "I007",
+        "nom": "Université Hubert de Fès",
+        "ville": "Fès",
+        "pays": "Maroc"
+    },
+    {
+        "id": "I008",
+        "nom": "Institut Joly de Fès",
+        "ville": "Fès",
+        "pays": "Maroc"
+    },
+    {
+        "id": "I009",
+        "nom": "École supérieure Gallet de Fès",
+        "ville": "Fès",
+        "pays": "Maroc"
+    },
+    {
+        "id": "I010",
+        "nom": "Université Henry de Marrakech",
+        "ville": "Marrakech",
+        "pays": "Maroc"
+    },
+    {
+        "id": "I011",
+        "nom": "Institut Labbé de Marrakech",
+        "ville": "Marrakech",
+        "pays": "Maroc"
+    },
+    {
+        "id": "I012",
+        "nom": "École supérieure Morvan de Marrakech",
+        "ville": "Marrakech",
+        "pays": "Maroc"
+    },
+    {
+        "id": "I013",
+        "nom": "Université Fernandez de Tanger",
+        "ville": "Tanger",
+        "pays": "Maroc"
+    },
+    {
+        "id": "I014",
+        "nom": "Institut Maury de Tanger",
+        "ville": "Tanger",
+        "pays": "Maroc"
+    },
+    {
+        "id": "I015",
+        "nom": "École supérieure Briand de Tanger",
+        "ville": "Tanger",
+        "pays": "Maroc"
+    },
+    {
+        "id": "I016",
+        "nom": "Université David de Lyon",
+        "ville": "Lyon",
+        "pays": "France"
+    },
+    {
+        "id": "I017",
+        "nom": "Institut Martinez de Lyon",
+        "ville": "Lyon",
+        "pays": "France"
+    },
+    {
+        "id": "I018",
+        "nom": "École supérieure Morin de Lyon",
+        "ville": "Lyon",
+        "pays": "France"
+    },
+    {
+        "id": "I019",
+        "nom": "Université Carpentier de Montréal",
+        "ville": "Montréal",
+        "pays": "Canada"
+    },
+    {
+        "id": "I020",
+        "nom": "Institut Rey de Montréal",
+        "ville": "Montréal",
+        "pays": "Canada"
+    },
+    {
+        "id": "I021",
+        "nom": "École supérieure Bodin de Montréal",
+        "ville": "Montréal",
+        "pays": "Canada"
+    },
+    {
+        "id": "I022",
+        "nom": "Université Marion de Bruxelles",
+        "ville": "Bruxelles",
+        "pays": "Belgique"
+    },
+    {
+        "id": "I023",
+        "nom": "Institut Michel de Bruxelles",
+        "ville": "Bruxelles",
+        "pays": "Belgique"
+    },
+    {
+        "id": "I024",
+        "nom": "École supérieure Guilbert de Bruxelles",
+        "ville": "Bruxelles",
+        "pays": "Belgique"
+    },
+    {
+        "id": "I025",
+        "nom": "Université Philippe de Tunis",
+        "ville": "Tunis",
+        "pays": "Tunisie"
+    },
+    {
+        "id": "I026",
+        "nom": "Institut Auger de Tunis",
+        "ville": "Tunis",
+        "pays": "Tunisie"
+    },
+    {
+        "id": "I027",
+        "nom": "École supérieure Delahaye de Tunis",
+        "ville": "Tunis",
+        "pays": "Tunisie"
+    },
+    {
+        "id": "I028",
+        "nom": "Université Boutin de Dakar",
+        "ville": "Dakar",
+        "pays": "Sénégal"
+    },
+    {
+        "id": "I029",
+        "nom": "Institut Humbert de Dakar",
+        "ville": "Dakar",
+        "pays": "Sénégal"
+    },
+    {
+        "id": "I030",
+        "nom": "École supérieure Vasseur de Dakar",
+        "ville": "Dakar",
+        "pays": "Sénégal"
+    }
+]
